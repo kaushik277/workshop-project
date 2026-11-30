@@ -1,0 +1,1 @@
+"df stands for DataFrame. It is a Pandas data structure used to store tabular data in rows and columns. In our project, the student data from the CSV file is loaded into a DataFrame called df, and all analysis, calculations, visualizations, and summaries are performed using this DataFrame.
